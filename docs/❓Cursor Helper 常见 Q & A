@@ -1,0 +1,137 @@
+🔧 命令相关问题
+Q1: 命令无响应（输入 /review 无响应）
+原因：命令文件可能没有自动创建或版本不匹配
+解决方法：
+打开命令面板：Ctrl+Shift+P (Windows/Linux) 或 Cmd+Shift+P (Mac)
+搜索：初始化 / 更新 Cursor Helper 命令
+执行该命令，等待完成
+刷新工作区：执行 Developer: Reload Window 重新加载窗口（重要！）
+重新尝试使用 /review
+Q2: 插件安装后没有自动创建命令文件？
+解决方法：
+插件会在工作区打开时自动创建命令文件
+如果未自动创建，可以手动执行：
+打开命令面板（Ctrl+Shift+P / Cmd+Shift+P）
+输入 初始化 / 更新 Cursor Helper 命令
+执行命令
+Q3: 插件更新后命令文件会自动更新吗？
+答案：是的！
+插件更新后会自动检测版本
+如果命令文件版本不匹配，会自动更新到最新版本
+你也可以手动执行初始化命令强制更新
+Q4: 命令显示是新版但实际执行的是旧版怎么办？
+原因：这是 Cursor 缓存问题
+解决方法（按顺序尝试）：
+执行 Developer: Reload Window 重新加载窗口
+重启 Cursor
+使用 "清空无效 Cursor Helper 命令" 功能清空后重新初始化（最彻底）
+打开命令面板 → 搜索 清空无效 Cursor Helper 命令
+执行清空操作
+再执行 初始化 / 更新 Cursor Helper 命令
+刷新窗口
+Q5: 多工作区环境下命令文件异常？
+解决方法：
+确保已打开工作区（不是单文件夹模式）
+执行 "初始化 / 更新 Cursor Helper 命令"
+插件会为所有工作区创建/更新命令文件
+执行 Developer: Reload Window 重新加载窗口
+📊 评审报告问题
+Q6: 评审报告在哪里查看？
+报告位置：
+总结性报告：cursor-helper/{branch}/review/reports/summary/
+详细文件报告：cursor-helper/{branch}/review/reports/files/
+必须提交的报告：
+✅ 代码评审总结.md - 必须提交
+✅ PRD符合性评审.md - 如果提供了 PRD，必须提交
+✅ 技术方案符合性评审.md - 如果提供了技术方案，必须提交
+Q7: 评审报告需要提交哪些文件？
+提交规则：
+✅ 提交 reports/summary/ 目录下的所有总结性报告
+❌ 不需要提交 reports/files/ 目录下的详细报告（已自动忽略）
+💡 .gitignore 会自动更新，临时文件会被忽略，总结性报告会被保留 
+Q8: 评审效果不好怎么办？
+重要提示：评审的精准度和深度与团队规则库的丰富程度强相关
+提升方法：
+在 .cursor/rules/ 目录下添加更多业务规则
+规则越丰富、越精准，评审效果越好
+使用 /generate-rule 将评审建议固化为规则
+使用 /organize-rules 定期整理规则文件
+🔄 使用流程问题
+Q9: 支持评审未提交的代码吗？
+答案：支持！
+工具支持评审工作目录中未提交的更改（包括已暂存和未暂存的更改）
+可以在提交前进行自检
+推荐新开窗口（Ctrl+Shift+N）执行 /review，效果更好
+Q10: /fix 命令需要注意什么？
+重要提示：
+💡 使用修复命令前，请务必切换到 Plan Mode！
+快捷键：Shift + Tab（在 Cursor 聊天界面中按此快捷键即可切换）
+Plan Mode 允许 AI 先制定详细的修复计划，再逐步执行
+可以避免一次性修改过多代码，提高修复的可控性
+📝 规则管理问题
+Q11: 规则文件保存在哪里？
+规则位置：
+规则文件保存在 .cursor/rules/ 目录
+会自动加载和应用
+支持多个规则文件
+Q12: 如何生成规则？
+方法：
+执行 /generate-rule 命令
+基于评审建议自动生成规则
+规则会自动保存到 .cursor/rules/ 目录
+Q13: 规则冲突怎么办？
+功能：
+🛡️ 插件会自动检测规则冲突
+使用 /organize-rules 可以整理规则文件
+定期执行规则整理，保持规则库整洁
+Q14: 支持跨项目需求评审吗？（v0.1.5 新增）
+答案：支持！
+🌐 跨项目需求评审支持：
+- PRD和技术方案文档即使不属于当前项目，也会执行符合性评审
+- 自动识别跨项目需求，在评审报告中明确标注
+- 只评审当前项目范围内的代码实现，不会因为其他项目未实现而扣分
+- 智能识别当前项目在整体需求中的角色和范围
+使用方法：
+- 正常使用 /review @Browser <PRD链接> 即可
+- 工具会自动识别是否为跨项目需求
+- 评审报告会明确标注跨项目需求说明
+Q15: 卸载插件后命令文件会残留吗？（v0.1.5 新增）
+答案：不会！
+🧹 插件卸载自动清理：
+- 插件卸载时会自动删除所有插件相关的命令文件（包括当前版本）
+- 静默模式执行，不影响用户体验
+- 保持系统整洁，避免遗留文件占用空间
+- 无需手动清理，卸载后系统干净
+🔧 其他问题
+
+
+🎯 为什么使用工作区？
+
+图片: https://odocs.myoas.com/uploader/f/L6cXcuOkrb2mOTYt.png?source=all&accessToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImRlZmF1bHQiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3NjUwMjQ0OTksImZpbGVHVUlEIjoiNDczUXlQN0dPMlRuUnYzdyIsImlhdCI6MTc2NTAyMzg5OSwiaXNzIjoidXBsb2FkZXJfYWNjZXNzX3Jlc291cmNlIiwicGFhIjoiYWxsOmFsbDo4ZmUzNjY3OC04NWE4LTQ0YWItYWQ4MC1lYWYyOTEwMjA3MDAiLCJ1c2VySWQiOjI4NDI0NH0.xTQk6-QSiW77MmjqFBHHgXrs2QTI6wGqXlsuPb-wo1k
+图片: https://odocs.myoas.com/uploader/f/Pl0VboFi8FaYBfw3.png?source=all&accessToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImRlZmF1bHQiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3NjUwMjQ0OTksImZpbGVHVUlEIjoiNDczUXlQN0dPMlRuUnYzdyIsImlhdCI6MTc2NTAyMzg5OSwiaXNzIjoidXBsb2FkZXJfYWNjZXNzX3Jlc291cmNlIiwicGFhIjoiYWxsOmFsbDo4ZmUzNjY3OC04NWE4LTQ0YWItYWQ4MC1lYWYyOTEwMjA3MDAiLCJ1c2VySWQiOjI4NDI0NH0.xTQk6-QSiW77MmjqFBHHgXrs2QTI6wGqXlsuPb-wo1k
+
+✨ 工作区的核心价值
+🔗 联动查看代码，提升评审效率
+✅ 多文件夹联动：工作区可以包含多个文件夹，方便同时查看相关代码
+✅ 代码关联分析：评审时可以联动查看依赖代码、相关文件，理解代码上下文
+✅ 快速导航：工作区模式下，可以快速在多个文件夹间切换，提升评审效率
+
+📂 单文件夹也支持，灵活适应
+✅ 单文件夹模式：即使不创建工作区，单文件夹也可以使用，命令文件保存在用户主目录
+✅ 灵活切换：可以在单文件夹和工作区模式间灵活切换
+✅ 全局命令文件：非工作区环境下，使用全局命令文件，同样支持所有功能
+
+ 📕  工作区评审报告管理
+✅ 按工作区组织：评审报告保存在每个工作区的 reviews/ 目录下
+✅ 分支隔离：同一工作区的不同分支，评审报告互不干扰
+✅ 多工作区隔离：不同工作区的评审报告完全独立
+
+
+
+
+🎯 问题反馈
+💬 还有问题？欢迎反馈！
+😤 使用体验问题？ 快来反馈，有奖！
+💡 功能诉求？ 赶紧提建议，有奖！
+🐛 遇到 bug？ 别憋着，说出来，有奖！
+👉 点击这里反馈问题 👈

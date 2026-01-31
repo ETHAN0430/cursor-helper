@@ -1,0 +1,296 @@
+9.98秒直接上手！只要998
+❌❌❌告别冗长的理论知识、SOP、最佳实践！ ❌❌❌
+🚀 零配置、开箱即用，把时间还给开发者！
+
+⚡ 光速开始 Code Review
+📦 Step 1：安装插件（9秒）
+方法1：插件市场安装
+在 Cursor 中找到插件市场（如果没有就点边上的箭头找到Extensions）
+搜索：cursor-helper 或 YifeiCheng.cursor-helper
+点击安装按钮（勾选自动更新 Auto Update）
+就这么简单！安装完成。
+图片: https://odocs.myoas.com/uploader/f/s8o7ykwxJtgLnvRY.png?source=all&accessToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImRlZmF1bHQiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3NjUwMjQ0MTUsImZpbGVHVUlEIjoiVk1BUFY3RUtMNklWMkVxZyIsImlhdCI6MTc2NTAyMzgxNSwiaXNzIjoidXBsb2FkZXJfYWNjZXNzX3Jlc291cmNlIiwicGFhIjoiYWxsOmFsbDo4ZmUzNjY3OC04NWE4LTQ0YWItYWQ4MC1lYWYyOTEwMjA3MDAiLCJ1c2VySWQiOjI4NDI0NH0.-WiKDwt5CGxUw-_mMYd-g0N2pJmQSnmQ0KAy1-6xCVA
+
+方法2：命令行安装（备选）
+如果插件市场搜索不到，可以使用命令行安装：
+cursor --install-extension YifeiCheng.cursor-helper
+
+
+💡 Step 2：脸滚键盘（0.98秒）
+图片: https://odocs.myoas.com/uploader/f/TSARz0MvGPxLEAXV.png?source=all&accessToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImRlZmF1bHQiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3NjUwMjQ0MTUsImZpbGVHVUlEIjoiVk1BUFY3RUtMNklWMkVxZyIsImlhdCI6MTc2NTAyMzgxNSwiaXNzIjoidXBsb2FkZXJfYWNjZXNzX3Jlc291cmNlIiwicGFhIjoiYWxsOmFsbDo4ZmUzNjY3OC04NWE4LTQ0YWItYWQ4MC1lYWYyOTEwMjA3MDAiLCJ1c2VySWQiOjI4NDI0NH0.-WiKDwt5CGxUw-_mMYd-g0N2pJmQSnmQ0KAy1-6xCVA
+聊天框输入 /review 
+
+Tips：其他功能以及详细技巧 使用/help获取
+
+
+✅ Done：可以先去喝水上厕所，等着收AI作业
+不需要：
+❌ 阅读复杂文档
+❌ 配置命令文件
+❌ 设置任何参数
+❌ 理解复杂概念
+只需要：
+✅ 安装插件
+✅ 打开项目
+✅ 使用 /review 
+✅ 命令行 Run Everything
+
+
+
+🎯 产品定位
+Cursor Helper 致力于成为 AI IDE 生态中最实用的增强工具集
+
+深度洞察开发者真实需求，专注提供 AI IDE 核心功能之外的实用增强工具。
+我们不做重复造轮子的事，而是做 AI IDE 生态的补充者和增强者，与 AI IDE 形成互补关系。
+
+关注的AI IDE：Cursor、Trae（字节跳动）、CodeBuddy（腾讯）、Qoder（阿里巴巴）
+动态调整：
+🔍 提前识别功能重叠风险，关注产品迭代方向
+👀 重点关注字节跳动 Trae Fellow 的动向和未来产品规划
+📢 如 AI IDE 跟进我们的功能，会及时说明并下线相关功能
+
+
+重要说明：
+ ⚠️ 评审效果与团队业务规则强相关：Cursor Helper 负责提供一键傻瓜式的评审、修复、规则生成流程，但评审质量的好坏主要取决于团队在 .cursor/rules/ 目录下沉淀的业务规则。规则越丰富、越精准，评审效果越惊艳。我们提供便捷的工具和辅助生成能力，帮助团队将经验沉淀为规则资产。
+
+⚠️ Cursor 版本建议更新到最新版，最低要求：
+✅ Plan Mode 支持
+✅ 自带Browser MCP 支持
+
+
+😡 开篇：痛点与价值
+开发者的真实痛点：被各种 SOP 和配置折磨的日常，你是否也有这样的经历？
+用户痛点
+📚 文档海洋：各种 SOP、配置文档、使用指南，需要阅读大量文档才能开始使用
+⚙️ 配置地狱：需要手动配置规则文件、设置各种选项，30分钟配置才能开始评审
+📋 结果散乱：评审结果散落在聊天记录、流水线、文档中，格式不统一，无法追溯
+😰 修复混乱：修复计划混乱，修复过程无记录，修复验证困难
+🔄 手动维护：命令文件需要手动更新，版本不一致，更新无感知
+
+Cursor Helper 解决方案
+✨ 开箱即用：安装后直接使用，无需配置，无需阅读文档
+🛡️ 自动管理：规则文件、命令文件自动创建和维护，零配置成本
+📊 结构化输出：评审报告结构化，总结合详情分开，格式统一，便于追溯
+🛠️ 智能修复：自动生成修复计划，按优先级修复，修复过程完整记录
+⚙️ 自动同步：命令文件自动更新，版本自动检测，无需手动维护
+
+Cursor Helper 核心价值
+🚀 开箱即用，傻瓜式操作：不需要阅读复杂文档、不需要设置任何参数、安装即用、自动初始化、智能检测、工作区自适应
+
+评审报告
+📋 评审报告强校验 PRD/技术文档 符合度：严格评估实现是否符合需求
+🌐 跨项目需求评审支持（v0.1.5 新增）：PRD和技术方案文档即使不属于当前项目，也会执行符合性评审，自动识别跨项目需求，只评审当前项目范围内的代码实现
+📊 评审报告结构化：总结与详情分开，形成团队沉淀
+🤖 评审报告输出模型信息：便于对比和 PK，选择最适合的模型
+🎯 AI 驱动的智能评审：多维度分析、上下文理解、规则驱动
+📈 结构化的追溯体系：双层报告结构、多维度总结性评审、统一格式、版本管理
+
+规则管理
+✨ 规则资产化升级：一键生成 + 智能整理，沉淀团队研发经验
+🛡️ 规则冲突自动检测：优化Cursor原生问题，提高规则可维护性。
+❌ 用户纠错规则总结：自动识别用户纠正，总结生成规则避免重复错误
+
+工具管理
+📄 Gitignore 自动化管理：静默维护忽略规则，只提交 CR 报告
+⚙️ 命令自动同步维护：自动更新机制、自动创建、自动同步、零维护成本
+🧹 插件卸载自动清理（v0.1.5 新增）：卸载插件时自动删除所有命令文件，保持系统整洁
+📁 文档管理：文档目录自动创建、文档自动保存、文档引用
+🔧 智能工作区管理：多工作区支持、单文件夹支持、分支隔离、多工作区隔离
+
+
+
+🎓 流程图
+图片: https://odocs.myoas.com/uploader/f/KoEfYN0T54fqjzLI.png?source=all&accessToken=eyJhbGciOiJIUzI1NiIsImtpZCI6ImRlZmF1bHQiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3NjUwMjQ0MTUsImZpbGVHVUlEIjoiVk1BUFY3RUtMNklWMkVxZyIsImlhdCI6MTc2NTAyMzgxNSwiaXNzIjoidXBsb2FkZXJfYWNjZXNzX3Jlc291cmNlIiwicGFhIjoiYWxsOmFsbDo4ZmUzNjY3OC04NWE4LTQ0YWItYWQ4MC1lYWYyOTEwMjA3MDAiLCJ1c2VySWQiOjI4NDI0NH0.-WiKDwt5CGxUw-_mMYd-g0N2pJmQSnmQ0KAy1-6xCVA
+
+
+
+📋 核心功能（/help）
+功能1：智能代码评审（/review）
+1. 建议升级Cursor到 自带 Browser MCP 版本
+2. Cursor 2.1 新增的 Agent Review 开启commit自动review结合使用；二者互补，区别可以看【竞品分析】章节
+
+💡 推荐新开窗口使用：新开窗口（Ctrl+Shift+N）执行 /review 效果更好，可以获得更完整的上下文和更准确的评审结果
+
+命令介绍
+基本用法：自动对当前代码进行全面的代码评审，生成结构化的评审报告，包括问题分类、代码质量评分、规则冲突检查等。
+/review                              # 自动检测 Git 远程默认分支
+/review develop                      # 指定对比分支
+/review @Browser https://prd-link.com # 关联 PRD 文档
+
+文档结构
+```
+cursor-helper/
+└── feature-branch/
+    └── review/
+        ├── docs/
+        │   ├── prd.md              # PRD 文档（临时文件，会被忽略）
+        │   └── tech-design.md      # 技术方案（临时文件，会被忽略）
+        ├── reports/
+        │   ├── summary/            # ✨ 总结性报告目录（会被提交到 Git）
+        │   │   ├── 代码评审总结.md
+        │   │   ├── PRD符合性评审.md      # 如果提供了 PRD
+        │   │   └── 技术方案符合性评审.md  # 如果提供了技术方案
+        │   └── files/              # 文件详细报告目录（会被忽略，不提交）
+        │       ├── 01_extension.ts.md
+        │       └── ...
+        └── rule_improvements.md    # 规则优化建议（临时文件，会被忽略）
+```
+
+使用建议
+新开窗口使用：新开窗口（Ctrl+Shift+N）执行 /review 效果更好
+关联文档：支持关联 PRD 和技术方案文档，自动生成符合性评审报告
+规则驱动：评审效果与团队在 .cursor/rules/ 目录下的规则沉淀强相关
+
+Git 推荐提交报告：
+在提交代码时，将 reports/summary/ 目录下的所有总结性报告一并提交
+评审人可以直接在 Git 仓库中查看这些报告，无需额外操作
+临时文件（reports/files/、docs/、diff/ 等）会被自动忽略，不会提交到 Git
+
+✅ 代码评审总结.md - 必须提交，包含问题统计和总体评价
+✅ PRD符合性评审.md - 如果提供了 PRD 文档，必须提交，包含需求符合性分析
+✅ 技术方案符合性评审.md - 如果提供了技术方案文档，必须提交，包含技术方案符合性分析
+
+
+
+功能2：智能代码修复（/fix）
+命令介绍
+**基本用法**：基于评审报告，自动生成修复计划并执行代码修复，支持按优先级批量修复问题。
+```
+/fix
+```
+
+
+文档结构
+```
+cursor-helper/
+└── feature-branch/
+    └── fix/
+        ├── fix_plan.md      # 修复计划
+        └── fix_report.md   # 修复报告
+```
+
+
+使用建议
+Plan Mode 支持：在 Plan Mode 下执行修复，确保可控性
+提交修复报告：gitignore 已自动适配，提交 fix_report.md
+
+功能3：规则辅助生成（/generate-rule）
+命令介绍
+基本用法：一键将评审建议或业务文档转化为 .cursor/rules/ 规则文件，让团队经验沉淀为可复用的规则资产。
+/generate-rule                    # 基于 rule_improvements.md 生成规则
+/generate-rule @Browser <URL>      # 基于业务文档生成规则（无规则时）
+文档结构
+.cursor/
+└── rules/
+    └── generated_rules.md    # 生成的规则文件（需人工审核后生效）
+使用建议
+从评审报告学习：执行 /review 后，AI 会生成 rule_improvements.md，包含规则优化建议
+从业务文档提取：支持从 PRD、技术方案等在线文档中提取业务规则
+人工审核：生成的规则文件需要人工审核后生效
+
+功能4：规则整理工具（/organize-rules）
+命令介绍
+基本用法：一键整理和优化 .cursor/rules/ 文件夹，自动检查规则文件格式、识别重复内容、合并相似规则文件并智能重命名，生成总分格式的整理报告。
+/organize-rules
+规则组织结构
+规则文件按业务/技术分类组织：
+.cursor/rules/
+├── business/                    # 业务规则（业务逻辑规范、业务概念定义）
+│   ├── code-review-standards.mdc
+│   └── error-code-standards.mdc
+└── technical/                   # 技术规则（代码规范、架构设计规范）
+    ├── cursor-command-development.mdc
+    └── typescript-standards.mdc
+整理能力：格式检查、分类识别、重复检测、智能重命名、分类整理、生成总分格式报告
+文档结构
+cursor-helper/
+└── feature-branch/
+    └── organize-rules/
+        └── rules-organization-report.md  # 整理报告（总分格式，先结论后详情）
+使用建议
+人工审核：整理报告中的优化建议需要人工审核后执行
+定期整理：定期执行整理操作，保持规则文件结构清晰
+
+
+
+功能5：Gitignore 自动管理
+命令介绍
+基本用法：自动更新 .gitignore 和 .cursorignore 文件，智能管理 Cursor Helper AI 相关文件的忽略规则。
+执行方式：
+自动执行：插件启动时自动执行（静默模式，推荐）
+手动执行：命令面板 → Cursor Helper:管理 Gitignore 文件
+文档结构
+项目根目录/
+├── .gitignore      # 自动更新，忽略临时文件
+└── .cursorignore   # 自动更新，保留重要报告
+使用建议
+自动管理：插件启动时自动更新，无需手动操作
+保留重要报告：总结性评审报告（reports/summary/）会被保留，可提交到 Git
+忽略临时文件：详细文件评审报告、diff 文件等临时文件自动忽略
+
+
+功能X：更多功能正在内测中，敬请期待！🚀 
+https://odocs.myoas.com/sheets/erAdP9Bx8jCDw7AG/MODOC
+
+规则：重要说明 💡
+🤖 Cursor Helper：负责一键傻瓜式执行。提供评审、修复、规则生成的完整流程，零配置开箱即用。
+🧠 团队规则库：负责业务级把关。评审效果的好坏主要取决于团队在 .cursor/rules/ 目录下沉淀的业务规则。
+我们的价值
+✅ 降低规则使用门槛：不需要懂 Prompt 工程，不需要手写规则文件，/generate-rule 一键生成
+✅ 加速规则积累：每次评审发现问题，都可以快速固化为规则，规则库越用越厚
+✅ 提供完整闭环：评审 → 修复 → 规则沉淀，形成完整的质量保障体系
+未来规划
+🚀 我们正在规划更强大的规则能力，包括：
+📚 规则模板库：提供常见业务场景的规则模板
+🎯 规则智能推荐：基于代码库自动推荐适合的规则
+📊 规则效果评估：评估规则的使用效果和覆盖率
+🔄 规则版本管理：支持规则的版本控制和团队协作
+
+
+
+
+
+
+
+
+📊 竞品分析
+
+
+🔧 技术说明
+Git Bash 支持
+Windows 环境下的 Git Bash：
+✅ 路径兼容：自动检测 HOME 和 USERPROFILE 环境变量
+✅ 路径转换：正确处理 Windows 路径和 Unix 路径的转换
+✅ 命令兼容：支持 Git Bash 中的命令执行
+使用建议：
+在 Git Bash 中使用时，插件会自动处理路径转换
+如果遇到路径问题，建议使用 PowerShell 或 CMD
+
+Cursor 版本
+最低要求：
+✅ Plan Mode 支持
+✅ 自带Browser MCP 支持
+升级 Cursor：
+自动升级：Cursor 会自动检查并提示升级
+手动升级：访问 Cursor 官网 下载最新版本（注意自己装的是User还是System）
+版本检查：在 Cursor 中按 Ctrl+Shift+P → 输入 About 查看版本信息
+升级后注意事项：
+✅ 插件会自动适配新版本的 Cursor API
+✅ 建议升级后重新加载窗口：Ctrl+Shift+P → Developer: Reload Window
+✅ 如果遇到问题，可以重新安装插件
+
+
+
+
+❓常见 Q & A
+https://odocs.myoas.com/docs/473QyP7GO2TnRv3w
+
+
+
+🙋 Cursor Helper 问题有奖反馈
+
+🔗 相关资源
+💬 问题反馈：https://odocs.myoas.com/sheets/erAdP9Bx8jCDw7AG/MODOC
+📦 插件主页：https://open-vsx.org/extension/YifeiCheng/cursor-helper
+🔄 Cursor 官网：https://cursor.com/cn/docs
+
